@@ -1,0 +1,6 @@
+title: Ilona Pogoulai
+description: Legal advisor in Abu Dhabi working in international business and corporate law.
+url: https://ilonapogoulai.github.io
+permalink: /:title.html
+plugins:
+  - jekyll-sitemap

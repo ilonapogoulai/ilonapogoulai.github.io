@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}Ilona Pogoulai</title>
+<meta name="description" content="{{ page.summary | default: site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{% if page.title %}{{ page.title }} | {% endif %}Ilona Pogoulai">
+<meta property="og:description" content="{{ page.summary | default: site.description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+<meta property="og:image" content="{{ site.url }}/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="{{ page.body }}">
+<header class="bar"><nav>
+<a class="logo" href="index.html">Ilona Pogoulai</a>
+<a href="index.html#about">About</a><a href="index.html#focus">Focus</a><a href="index.html#studies">Studies</a><a href="blog.html">Articles</a><a class="talk" href="#contact">Contact</a>
+</nav></header>
+{{ content }}
+<footer id="contact"><div class="wrap">
+<div class="cols">
+<p class="name">Ilona<br>Pogoulai</p>
+<p>Abu Dhabi<br>English, French, Ukrainian, Russian, Arabic, Italian and German</p>
+<p>
+<a href="mailto:info@alrashdilawyers.ae">info@alrashdilawyers.ae</a><br>
+<a href="https://www.linkedin.com/in/ilona-pogoulai/">LinkedIn</a><br>
+<a href="https://www.instagram.com/ilona.pog/">Instagram</a></p>
+</div>
+<ul class="topics"><li><a href="company-setup-abu-dhabi.html">Company setup</a></li><li><a href="adgm-foundations.html">ADGM Foundations</a></li><li><a href="family-office-abu-dhabi.html">Family office</a></li><li><a href="wills-for-expats-uae.html">Expat wills</a></li><li><a href="uae-golden-visa-families.html">Golden Visa</a></li></ul>
+<small>General information, not legal advice. Views are my own and not those of any firm I work with.</small>
+</div></footer>
+</body>
+</html>

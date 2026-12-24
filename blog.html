@@ -1,0 +1,13 @@
+---
+layout: default
+title: Articles on UAE business structures and contracts
+summary: Articles by Ilona Pogoulai on business structures, contracts and governance.
+---
+<main class="wrap">
+<h1 class="mast">Blog</h1>
+<div class="posts" style="margin-top:26px">
+{% for post in site.posts %}
+<a href="{{ post.url | remove_first: '/' }}"><h2>{{ post.title }}</h2><p>{{ post.date | date: "%-d %B %Y" }}. {{ post.summary }}</p></a>
+{% endfor %}
+</div>
+</main>
