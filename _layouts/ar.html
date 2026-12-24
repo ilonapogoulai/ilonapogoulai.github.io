@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}Ilona Pogoulai</title>
+<meta name="description" content="{{ page.summary | default: site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{% if page.title %}{{ page.title }} | {% endif %}Ilona Pogoulai">
+<meta property="og:description" content="{{ page.summary | default: site.description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+<meta property="og:image" content="{{ site.url }}/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="lang-ar.css">
+<link rel="alternate" hreflang="en" href="https://ilonapogoulai.github.io/"><link rel="alternate" hreflang="fr" href="https://ilonapogoulai.github.io/fr.html"><link rel="alternate" hreflang="ru" href="https://ilonapogoulai.github.io/ru.html"><link rel="alternate" hreflang="ar" href="https://ilonapogoulai.github.io/ar.html"><link rel="alternate" hreflang="x-default" href="https://ilonapogoulai.github.io/">
+</head>
+<body class="{{ page.body }}">
+<header class="bar"><nav>
+<div class="brand"><a class="logo" href="ar.html">Ilona Pogoulai</a><span class="langs"><a href="index.html" lang="en">ENG</a><a href="fr.html" lang="fr">FR</a><a href="ru.html" lang="ru">RUS</a><a href="ar.html" lang="ar" aria-current="page">AR</a></span></div>
+<a href="ar.html#about">نبذة</a><a href="ar.html#focus">أسئلة</a><a href="ar.html#studies">الدراسة</a><a href="blog.html">مقالات</a><a class="talk" href="#contact">تواصل</a>
+</nav></header>
+{{ content }}
+<footer id="contact"><div class="wrap">
+<div class="cols">
+<p class="name">Ilona<br>Pogoulai</p>
+<p>أبوظبي<br>الإنجليزية والفرنسية والأوكرانية والروسية والعربية والإيطالية والألمانية</p>
+<p>
+<a href="mailto:info@alrashdilawyers.ae">info@alrashdilawyers.ae</a><br>
+<a href="https://www.linkedin.com/in/ilona-pogoulai/">LinkedIn</a><br>
+<a href="https://www.instagram.com/ilona.pog/">Instagram</a></p>
+</div>
+<ul class="topics"><li><a href="company-setup-abu-dhabi.html">تأسيس الشركات</a></li><li><a href="adgm-foundations.html">مؤسسات سوق أبوظبي العالمي</a></li><li><a href="family-office-abu-dhabi.html">المكتب العائلي</a></li><li><a href="wills-for-expats-uae.html">الوصايا</a></li><li><a href="uae-golden-visa-families.html">الإقامة الذهبية</a></li></ul>
+<small>معلومات عامة وليست استشارة قانونية. الآراء تخصني ولا تمثل أي مكتب أعمل معه.</small>
+</div></footer>
+</body>
+</html>

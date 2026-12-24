@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}Ilona Pogoulai</title>
+<meta name="description" content="{{ page.summary | default: site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{% if page.title %}{{ page.title }} | {% endif %}Ilona Pogoulai">
+<meta property="og:description" content="{{ page.summary | default: site.description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+<meta property="og:image" content="{{ site.url }}/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="https://ilonapogoulai.github.io/"><link rel="alternate" hreflang="fr" href="https://ilonapogoulai.github.io/fr.html"><link rel="alternate" hreflang="ru" href="https://ilonapogoulai.github.io/ru.html"><link rel="alternate" hreflang="ar" href="https://ilonapogoulai.github.io/ar.html"><link rel="alternate" hreflang="x-default" href="https://ilonapogoulai.github.io/">
+</head>
+<body class="{{ page.body }}">
+<header class="bar"><nav>
+<div class="brand"><a class="logo" href="fr.html">Ilona Pogoulai</a><span class="langs"><a href="index.html" lang="en">ENG</a><a href="fr.html" lang="fr" aria-current="page">FR</a><a href="ru.html" lang="ru">RUS</a><a href="ar.html" lang="ar">AR</a></span></div>
+<a href="fr.html#about">À propos</a><a href="fr.html#focus">Domaines</a><a href="fr.html#studies">Formation</a><a href="blog.html">Articles</a><a class="talk" href="#contact">Contact</a>
+</nav></header>
+{{ content }}
+<footer id="contact"><div class="wrap">
+<div class="cols">
+<p class="name">Ilona<br>Pogoulai</p>
+<p>Abu Dhabi<br>Anglais, français, ukrainien, russe, arabe, italien et allemand</p>
+<p>
+<a href="mailto:info@alrashdilawyers.ae">info@alrashdilawyers.ae</a><br>
+<a href="https://www.linkedin.com/in/ilona-pogoulai/">LinkedIn</a><br>
+<a href="https://www.instagram.com/ilona.pog/">Instagram</a></p>
+</div>
+<ul class="topics"><li><a href="company-setup-abu-dhabi.html">Création de société</a></li><li><a href="adgm-foundations.html">Fondations ADGM</a></li><li><a href="family-office-abu-dhabi.html">Family office</a></li><li><a href="wills-for-expats-uae.html">Testaments</a></li><li><a href="uae-golden-visa-families.html">Golden Visa</a></li></ul>
+<small>Informations générales, et non un conseil juridique. Ces opinions sont les miennes et non celles des cabinets avec lesquels je travaille.</small>
+</div></footer>
+</body>
+</html>

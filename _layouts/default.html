@@ -15,10 +15,11 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
-</head>
+{% if page.url == "/" or page.url == "/index.html" %}<link rel="alternate" hreflang="en" href="https://ilonapogoulai.github.io/"><link rel="alternate" hreflang="fr" href="https://ilonapogoulai.github.io/fr.html"><link rel="alternate" hreflang="ru" href="https://ilonapogoulai.github.io/ru.html"><link rel="alternate" hreflang="ar" href="https://ilonapogoulai.github.io/ar.html"><link rel="alternate" hreflang="x-default" href="https://ilonapogoulai.github.io/">
+{% endif %}</head>
 <body class="{{ page.body }}">
 <header class="bar"><nav>
-<a class="logo" href="index.html">Ilona Pogoulai</a>
+<div class="brand"><a class="logo" href="index.html">Ilona Pogoulai</a><span class="langs"><a href="index.html" lang="en" aria-current="page">ENG</a><a href="fr.html" lang="fr">FR</a><a href="ru.html" lang="ru">RUS</a><a href="ar.html" lang="ar">AR</a></span></div>
 <a href="index.html#about">About</a><a href="index.html#focus">Focus</a><a href="index.html#studies">Studies</a><a href="blog.html">Articles</a><a class="talk" href="#contact">Contact</a>
 </nav></header>
 {{ content }}
