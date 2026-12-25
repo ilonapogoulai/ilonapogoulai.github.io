@@ -66,7 +66,7 @@ box.addEventListener('scroll',mark,{passive:true});mark();
 (function(){var v=document.getElementById('heroV'),b=document.getElementById('pause');
 if(matchMedia("(max-aspect-ratio: 1/1)").matches)v.poster="img/poster-tall.jpg";
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-v.muted=true;v.src=matchMedia('(max-aspect-ratio: 1/1)').matches?'img/hero-tall.mp4':'img/hero-wide.mp4';
+v.muted=true;v.src=matchMedia('(max-aspect-ratio: 1/1)').matches?'img/hero-tall-soft.mp4':'img/hero-desk-clean.mp4';
 v.onplaying=function(){v.style.objectFit='cover';v.style.objectPosition='50% 0'};v.onplay=function(){b.hidden=false;b.textContent='Pause'};v.onpause=function(){b.textContent='Lecture'};
 b.onclick=function(){v.paused?v.play():v.pause()};var r=v.play();if(r)r.catch(function(){})})();
 </script>
